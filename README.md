@@ -27,3 +27,5 @@ npm run build
 ## Notes
 
 All text comes from my CV and from [my-portofolio](https://github.com/marwan-shamel1/my-portofolio). The four characters are my own pixel art.
+
+Deployed automatically by Vercel on every push to `main`.
